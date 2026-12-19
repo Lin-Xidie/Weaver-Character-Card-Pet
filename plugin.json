@@ -1,0 +1,10 @@
+{
+  "id": "weaver-pet",
+  "name": "大肥鱼桌宠",
+  "version": "1.1.48",
+  "author": "白清越",
+  "license": "MIT (基于 dsh-pet by PC2005-cloud)",
+  "entry": "io.dsh.pet.MainActivity",
+  "hostMin": "3.4.2",
+  "note": "织语内部桌宠插件包：仅 webm/memes/fonts 等资源；不含安装型 APK。"
+}
